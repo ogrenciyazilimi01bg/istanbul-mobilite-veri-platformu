@@ -28,7 +28,7 @@ with DAG(
         "cwd": KOK,
         "retries": 2,
         "retry_delay": pendulum.duration(seconds=15),
-        # ① Görev başarısız olunca
+        "on_failure_callback": uyari_gonder,
     },
 ):
 
@@ -47,3 +47,5 @@ with DAG(
     silver = BashOperator(task_id="silver", bash_command="dbt-core run --project-dir gece/dbt --select trafik_gece")
 
     sayfa_indir.expand(sayfa=sayfalar()) >> bronze >> kalite >> silver
+
+    

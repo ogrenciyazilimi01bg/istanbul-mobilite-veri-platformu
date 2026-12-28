@@ -2,9 +2,10 @@
 
 ## Bulgum
 
-① Panelde baktığım sayfanın adresi:
-② Orada gördüğüm şey:
+① Panelde baktığım sayfanın adresi:kesfet.html#hat-M4
+② Orada gördüğüm şey:M4 Kadıköy-Sabiha Gökçen metro hattında hafta içi en yoğun yolculuk saatleri 08.00-09.00 ve 18.00-19.00 aralıklarıdır. Pazar günleri ise hafta içine göre daha az yolculuk yapılmaktadır.
 ③ Nedeni (tahminse "tahmin" yazdım, doğruladıysam kaynağını yazdım):
+Tahmin: Hafta içi işe ve okula gidiş ile akşam eve dönüş yolculukları yoğunluğu artırıyor olabilir. Pazar günlerinde iş ve okul yolculuklarının azalması, yolculuk sayısının düşmesine neden olabilir.
 
 Adresin sonu neye baktığımı söyler: #hat-M2 M2 hattı, #hat-M2:Taksim M2'nin Taksim istasyonu, #kopru-1 köprüler listesindeki ilk köprü. Adresteki %C5%9F gibi parçalar kodlanmış Türkçe harflerdir.
 
