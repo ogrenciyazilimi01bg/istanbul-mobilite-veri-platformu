@@ -1,8 +1,8 @@
 {
-  "ad": "ogrenciyazilimi01bg",
-  "unvan": "",
-  "linkedin": "",
+  "ad": "Begüm Geçer",
+  "unvan": "Full stack developer",
+  "linkedin": "https://linkedin.com/in/begüm-g-a978773b2",
   "github": "https://github.com/ogrenciyazilimi01bg/istanbul-mobilite-veri-platformu",
-  "hata": "",
-  "karar": ""
+  "hata": "Gold ve Silver tablolarındaki yolculuk sayıları uyuşmuyordu. Denetim sonuçlarını inceleyerek yanlış sütunun kullanıldığını tespit ettim ve sorguyu düzelttim.",
+  "karar": "M4 metro hattındaki yoğunluğu hafta içi ve pazar günleriyle karşılaştırarak göstermeye karar verdim. Çünkü kullanıcıların ulaşım yoğunluğunu daha kolay anlamasını istedim."
 }
